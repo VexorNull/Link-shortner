@@ -3,26 +3,27 @@
     "online": false,
     "code": 404,
     "error": "HTTP Error 404: Not Found",
-    "checked_utc": "2026-12-21 01:56:22.765761"
+    "checked_utc": "2026-12-21 08:21:32.686759"
   },
   "GitHub Profile": {
     "online": true,
     "code": 200,
-    "checked_utc": "2026-12-21 01:56:23.183832"
+    "checked_utc": "2026-12-21 08:21:33.278986"
   },
   "Tanveer Web (Blogger)": {
-    "online": true,
-    "code": 200,
-    "checked_utc": "2026-12-21 01:56:23.464415"
+    "online": false,
+    "code": 429,
+    "error": "HTTP Error 429: Too Many Requests",
+    "checked_utc": "2026-12-21 08:21:33.644291"
   },
   "Digital Creator Vercel": {
     "online": true,
     "code": 200,
-    "checked_utc": "2026-12-21 01:56:23.782917"
+    "checked_utc": "2026-12-21 08:21:34.037582"
   },
   "Digital Creator Repo": {
     "online": true,
     "code": 200,
-    "checked_utc": "2026-12-21 01:56:24.428594"
+    "checked_utc": "2026-12-21 08:21:34.758521"
   }
 }
